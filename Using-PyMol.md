@@ -1,9 +1,9 @@
-PyMol comes in two flavors, [open source](https://github.com/schrodinger/pymol-open-source) and [commercial](https://pymol.org/2/). Compiling on a linux-related platform should not be a probelm, especially if you have the root privileges. Also, if you are affiliated with a larger scientific institution, you may check whether the institutional license is available.
+PyMol comes in two flavors, [open source](https://github.com/schrodinger/pymol-open-source) and [commercial](https://pymol.org/2/). Compiling on a linux-related platform should not be a problem, especially if you have the root privileges. Also, if you are affiliated with a larger scientific institution, you may check whether the institutional license is available.
 
 
 Any file with the extension "pml” should open in
 PyMol by doubleclicking. 
-If the double clicking does not work, try opening PyMol first, and then searching for the *.ml file from
+If the double clicking does not work, try opening PyMol first, and then searching for the *.pml file from
 the ‘File->Run Script ...’ drop-down menu.
 
 To inspect the protein structure, you can press the left button and drag the mouse to rotate, right button and drag to zoom, and middle button and drag to pan.
