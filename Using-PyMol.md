@@ -1,4 +1,4 @@
-PyMol comes in two flavors, [open source](https://github.com/schrodinger/pymol-open-source) and [commercial](https://pymol.org/2/). Compiling on a linux-related platform should not be a problem, especially if you have the root privileges. Also, if you are affiliated with a larger scientific institution, you may check whether the institutional license is available.
+PyMol comes in two flavors, [open source](https://github.com/schrodinger/pymol-open-source) and [commercial](https://pymol.org/2/). Compiling on a linux-related platform should not be a problem, especially if you have the root privileges. If you do not, check what your IT guy has been up to. Also, if you are affiliated with a larger scientific institution, you may check whether the institutional license is available.
 
 
 Any file with the extension "pml” should open in
